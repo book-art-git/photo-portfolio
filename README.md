@@ -1,6 +1,6 @@
 # photo-portfolio
 
-A lightweight portfolio landing page for navigating shared Adobe Lightroom gallery pages.
+A lightweight portfolio landing page for navigating shared Adobe Lightroom Album pages.
 
 ## License & Copyright
 
