@@ -31,6 +31,7 @@ To keep your site fast to load and sharp on modern screens while protecting your
 
 You can edit files directly on GitHub (open any file and click the **pencil icon**) or on your computer using [GitHub Desktop](https://desktop.github.com):
 
+- **Delete the `CNAME` File:** Delete the [CNAME](CNAME) file in the root folder—it stores the author's custom domain (`www.imagesabout.com`) and will cause a GitHub Pages conflict if left in your copy. (If you connect your own domain in Step 4, GitHub will create a new `CNAME` file for you automatically.)
 - **Replace the Banner & Thumbnails (`images/`):** Open the `images/` folder, delete all existing photos, `banner.jpg`, and `images/COPYRIGHT`, then upload your own `banner.jpg` (`2200px` wide) and cover thumbnails (`800 × 800px`).
 - **Update Your Name, Bio & Copyright ([index.html](index.html)):** Replace the page `<title>`, author name, portfolio title, banner image filename and `alt` text, artist statement, and the copyright notice in the `<footer>` with your own details.
 - **Update Your Galleries ([gallery.json](gallery.json)):** Replace the sample entries with your own albums—updating each project's `title`, `thumbnail` path (matching the exact filenames in `images/`), and Adobe Lightroom share `url`.
@@ -90,6 +91,6 @@ All artistic content, media, and personal information in this repository and on 
 - All photographs, the header banner (`images/banner.jpg`), and gallery cover thumbnails in the `images/` directory (see [images/COPYRIGHT](images/COPYRIGHT)).
 - All photographs and media hosted on the linked Adobe Lightroom shared gallery pages.
 - All written artistic content, including the artist statement, album titles, and project descriptions.
-- All personal information, branding, credentials, and links (including `Brian Etherington ARPS`, `Images About`, `www.imagesabout.com`, and personal Adobe Lightroom URLs) contained in [index.html](index.html), [gallery.json](gallery.json), or any other webpages in this repository.
+- All personal information, branding, credentials, and links (including `Brian Etherington ARPS`, `Images About`, `www.imagesabout.com`, and personal Adobe Lightroom URLs) contained in [index.html](index.html), [gallery.json](gallery.json), [CNAME](CNAME), or any other files in this repository.
 
 You may **not** copy, download, reproduce, redistribute, publish, train AI/ML models on, or otherwise use any photographs, written content, branding, or personal information without explicit prior written permission. Using **Use this template** or forking this repository grants rights to the code and template structure only—you must remove and replace all copyrighted content and personal information with your own before publishing.
